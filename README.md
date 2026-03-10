@@ -2,6 +2,8 @@
 
 A 2D parallax scrolling demo built with libGDX, showcasing two distinct scenes with multi-layer depth effects horizontally and vertically.
 
+This project includes two different scenes the user can switch between. Each scene displays the parallax effect on a different axis and includes and option to turn the effect off to better showcase the difference. 
+
 ---
 
 ## Running the Project
